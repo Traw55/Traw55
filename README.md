@@ -30,3 +30,4 @@ I enjoy working with frontend and backend technologies, improving my skills thro
 ## Connect with me
 - LinkedIn: linkedin.com/in/faisal-ageeli
 - Email: faisal.ageeli3@gmail.com
+- WhatsApp: 0571985786
