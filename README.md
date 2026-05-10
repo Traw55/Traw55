@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Faisal Ageeli 👋
 
-<!--
-**Traw55/Traw55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering Student | Web Developer | Aspiring Full-Stack Developer
 
-Here are some ideas to get you started:
+📍 Makkah, Saudi Arabia  
+🎓 Software Engineering Student at Umm Al-Qura University  
+💻 Interested in Frontend, Backend, and Full-Stack Development  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I'm a motivated Software Engineering student passionate about building modern, user-friendly applications.  
+I enjoy working with frontend and backend technologies, improving my skills through real-world projects, and learning new tools.
+
+## Tech Stack
+- HTML, CSS, JavaScript
+- React, SvelteKit
+- Java, Python, PHP
+- Spring Boot, Laravel, FastAPI
+- SQL, MySQL
+- Git & GitHub
+
+## Projects
+- Tabayun – Legal Comparison Platform
+- To-Do List Web App
+- Chat Application
+- Calculator App
+
+## Achievement
+🏆 2nd Place - Visionthon AI Innovation Challenge
+
+## Connect with me
+- LinkedIn: linkedin.com/in/faisal-ageeli
+- Email: faisal.ageeli3@gmail.com
