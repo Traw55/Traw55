@@ -24,8 +24,6 @@ I enjoy working with frontend and backend technologies, improving my skills thro
 - Chat Application
 - Calculator App
 
-## Achievement
-🏆 2nd Place - Visionthon AI Innovation Challenge
 
 ## Connect with me
 - LinkedIn: linkedin.com/in/faisal-ageeli
